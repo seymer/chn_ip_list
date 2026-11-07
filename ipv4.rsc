@@ -1,6 +1,6 @@
-# Generated at 2026-10-31 22:56:06 UTC
+# Generated at 2026-11-07 23:16:09 UTC
 # China public IPv4 only (no private/LAN/loopback)
-# Total IPv4 entries: 5640
+# Total IPv4 entries: 5644
 
 /ip firewall address-list remove [find list=chnroute]
 
@@ -79,7 +79,7 @@ add list=chnroute address=8.160.0.0/15
 add list=chnroute address=8.162.0.0/17
 add list=chnroute address=8.163.0.0/16
 add list=chnroute address=8.164.0.0/14
-add list=chnroute address=8.168.0.0/15
+add list=chnroute address=8.168.0.0/14
 add list=chnroute address=8.176.0.0/17
 add list=chnroute address=8.176.128.0/19
 add list=chnroute address=14.0.0.0/21
@@ -928,6 +928,7 @@ add list=chnroute address=81.173.20.0/22
 add list=chnroute address=81.173.28.0/24
 add list=chnroute address=82.156.0.0/15
 add list=chnroute address=94.191.0.0/17
+add list=chnroute address=95.82.8.0/23
 add list=chnroute address=101.0.0.0/22
 add list=chnroute address=101.1.0.0/22
 add list=chnroute address=101.2.172.0/22
@@ -3195,7 +3196,6 @@ add list=chnroute address=117.128.0.0/14
 add list=chnroute address=117.132.0.0/15
 add list=chnroute address=117.134.0.0/17
 add list=chnroute address=117.134.128.0/18
-add list=chnroute address=117.134.208.0/23
 add list=chnroute address=117.134.212.0/23
 add list=chnroute address=117.134.218.0/23
 add list=chnroute address=117.134.222.0/23
@@ -3938,7 +3938,10 @@ add list=chnroute address=175.188.0.0/14
 add list=chnroute address=177.201.160.0/19
 add list=chnroute address=177.203.96.0/19
 add list=chnroute address=177.203.224.0/19
+add list=chnroute address=178.236.38.0/23
+add list=chnroute address=178.236.233.0/24
 add list=chnroute address=178.236.234.0/24
+add list=chnroute address=178.236.237.0/24
 add list=chnroute address=179.236.0.0/19
 add list=chnroute address=180.76.0.0/14
 add list=chnroute address=180.84.0.0/15
@@ -5483,7 +5486,6 @@ add list=chnroute address=203.215.232.0/21
 add list=chnroute address=203.217.164.0/22
 add list=chnroute address=203.223.16.0/21
 add list=chnroute address=204.52.191.0/24
-add list=chnroute address=206.109.70.0/23
 add list=chnroute address=206.109.75.0/24
 add list=chnroute address=210.2.0.0/19
 add list=chnroute address=210.5.0.0/19
@@ -5621,8 +5623,10 @@ add list=chnroute address=223.122.18.0/23
 add list=chnroute address=223.122.20.0/22
 add list=chnroute address=223.122.26.0/23
 add list=chnroute address=223.122.29.0/24
+add list=chnroute address=223.123.176.0/21
 add list=chnroute address=223.123.196.0/22
-add list=chnroute address=223.123.204.0/22
+add list=chnroute address=223.123.205.0/24
+add list=chnroute address=223.123.206.0/23
 add list=chnroute address=223.123.208.0/20
 add list=chnroute address=223.123.224.0/19
 add list=chnroute address=223.124.0.0/14
