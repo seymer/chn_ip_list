@@ -1,6 +1,6 @@
-# Generated at 2026-11-07 23:16:09 UTC
+# Generated at 2026-11-14 23:31:48 UTC
 # China public IP only (IPv4 + IPv6, no private/LAN/loopback)
-# Total IPv4: 5644, IPv6: 2298
+# Total IPv4: 5642, IPv6: 2299
 
 /ip firewall address-list remove [find list=chnroute]
 /ipv6 firewall address-list remove [find list=chnroute]
@@ -3613,6 +3613,8 @@ add list=chnroute address=140.246.0.0/16
 add list=chnroute address=140.249.0.0/16
 add list=chnroute address=140.250.0.0/16
 add list=chnroute address=140.255.0.0/16
+add list=chnroute address=141.229.14.0/23
+add list=chnroute address=141.229.20.0/23
 add list=chnroute address=142.86.0.0/16
 add list=chnroute address=143.64.0.0/16
 add list=chnroute address=144.0.0.0/16
@@ -3940,9 +3942,7 @@ add list=chnroute address=177.201.160.0/19
 add list=chnroute address=177.203.96.0/19
 add list=chnroute address=177.203.224.0/19
 add list=chnroute address=178.236.38.0/23
-add list=chnroute address=178.236.233.0/24
 add list=chnroute address=178.236.234.0/24
-add list=chnroute address=178.236.237.0/24
 add list=chnroute address=179.236.0.0/19
 add list=chnroute address=180.76.0.0/14
 add list=chnroute address=180.84.0.0/15
@@ -5487,7 +5487,6 @@ add list=chnroute address=203.215.232.0/21
 add list=chnroute address=203.217.164.0/22
 add list=chnroute address=203.223.16.0/21
 add list=chnroute address=204.52.191.0/24
-add list=chnroute address=206.109.75.0/24
 add list=chnroute address=210.2.0.0/19
 add list=chnroute address=210.5.0.0/19
 add list=chnroute address=210.5.56.0/21
@@ -5624,7 +5623,6 @@ add list=chnroute address=223.122.18.0/23
 add list=chnroute address=223.122.20.0/22
 add list=chnroute address=223.122.26.0/23
 add list=chnroute address=223.122.29.0/24
-add list=chnroute address=223.123.176.0/21
 add list=chnroute address=223.123.196.0/22
 add list=chnroute address=223.123.205.0/24
 add list=chnroute address=223.123.206.0/23
@@ -5729,6 +5727,7 @@ add list=chnroute address=2001:df6:f400::/48
 add list=chnroute address=2001:df7:1480::/48
 add list=chnroute address=2001:df7:2b80::/48
 add list=chnroute address=2001:df7:6600::/48
+add list=chnroute address=2001:df7:d940::/48
 add list=chnroute address=2001:df7:e580::/48
 add list=chnroute address=2001:e08::/32
 add list=chnroute address=2001:e18::/32
@@ -6467,6 +6466,7 @@ add list=chnroute address=2402:7e20::/32
 add list=chnroute address=2402:7ee0::/32
 add list=chnroute address=2402:8160::/32
 add list=chnroute address=2402:8180::/32
+add list=chnroute address=2402:8260::/32
 add list=chnroute address=2402:8300::/32
 add list=chnroute address=2402:8380::/32
 add list=chnroute address=2402:85c0::/32
@@ -7830,8 +7830,7 @@ add list=chnroute address=2a0a:d685:220::/43
 add list=chnroute address=2a0a:d685:240::/42
 add list=chnroute address=2a0a:d685:280::/41
 add list=chnroute address=2a0a:d685:400::/40
-add list=chnroute address=2a0a:d685:500::/48
-add list=chnroute address=2a0a:d685:502::/47
+add list=chnroute address=2a0a:d685:500::/46
 add list=chnroute address=2a0a:d685:504::/48
 add list=chnroute address=2a0a:d685:506::/47
 add list=chnroute address=2a0a:d685:508::/48

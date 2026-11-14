@@ -1,6 +1,6 @@
-# Generated at 2026-11-07 23:16:09 UTC
+# Generated at 2026-11-14 23:31:48 UTC
 # China public IPv4 only (no private/LAN/loopback)
-# Total IPv4 entries: 5644
+# Total IPv4 entries: 5642
 
 /ip firewall address-list remove [find list=chnroute]
 
@@ -3612,6 +3612,8 @@ add list=chnroute address=140.246.0.0/16
 add list=chnroute address=140.249.0.0/16
 add list=chnroute address=140.250.0.0/16
 add list=chnroute address=140.255.0.0/16
+add list=chnroute address=141.229.14.0/23
+add list=chnroute address=141.229.20.0/23
 add list=chnroute address=142.86.0.0/16
 add list=chnroute address=143.64.0.0/16
 add list=chnroute address=144.0.0.0/16
@@ -3939,9 +3941,7 @@ add list=chnroute address=177.201.160.0/19
 add list=chnroute address=177.203.96.0/19
 add list=chnroute address=177.203.224.0/19
 add list=chnroute address=178.236.38.0/23
-add list=chnroute address=178.236.233.0/24
 add list=chnroute address=178.236.234.0/24
-add list=chnroute address=178.236.237.0/24
 add list=chnroute address=179.236.0.0/19
 add list=chnroute address=180.76.0.0/14
 add list=chnroute address=180.84.0.0/15
@@ -5486,7 +5486,6 @@ add list=chnroute address=203.215.232.0/21
 add list=chnroute address=203.217.164.0/22
 add list=chnroute address=203.223.16.0/21
 add list=chnroute address=204.52.191.0/24
-add list=chnroute address=206.109.75.0/24
 add list=chnroute address=210.2.0.0/19
 add list=chnroute address=210.5.0.0/19
 add list=chnroute address=210.5.56.0/21
@@ -5623,7 +5622,6 @@ add list=chnroute address=223.122.18.0/23
 add list=chnroute address=223.122.20.0/22
 add list=chnroute address=223.122.26.0/23
 add list=chnroute address=223.122.29.0/24
-add list=chnroute address=223.123.176.0/21
 add list=chnroute address=223.123.196.0/22
 add list=chnroute address=223.123.205.0/24
 add list=chnroute address=223.123.206.0/23
