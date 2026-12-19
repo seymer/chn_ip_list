@@ -1,4 +1,4 @@
-# Generated at 2026-12-13 08:17:52 UTC
+# Generated at 2026-12-19 22:39:42 UTC
 # China public IPv4 only (no private/LAN/loopback)
 # Total IPv4 entries: 5626
 
@@ -2465,7 +2465,6 @@ add list=chnroute address=103.205.108.0/22
 add list=chnroute address=103.205.116.0/22
 add list=chnroute address=103.205.120.0/22
 add list=chnroute address=103.205.136.0/22
-add list=chnroute address=103.205.162.0/24
 add list=chnroute address=103.205.188.0/22
 add list=chnroute address=103.205.192.0/21
 add list=chnroute address=103.205.200.0/22
@@ -3566,7 +3565,6 @@ add list=chnroute address=137.59.59.0/24
 add list=chnroute address=137.59.88.0/22
 add list=chnroute address=138.252.72.0/23
 add list=chnroute address=138.252.78.0/23
-add list=chnroute address=138.252.96.0/23
 add list=chnroute address=138.252.118.0/23
 add list=chnroute address=138.252.162.0/23
 add list=chnroute address=139.5.56.0/21
@@ -5606,7 +5604,9 @@ add list=chnroute address=223.122.18.0/23
 add list=chnroute address=223.122.20.0/22
 add list=chnroute address=223.122.26.0/23
 add list=chnroute address=223.122.29.0/24
-add list=chnroute address=223.123.176.0/21
+add list=chnroute address=223.123.176.0/22
+add list=chnroute address=223.123.180.0/23
+add list=chnroute address=223.123.182.0/24
 add list=chnroute address=223.123.198.0/23
 add list=chnroute address=223.123.206.0/23
 add list=chnroute address=223.123.208.0/20
