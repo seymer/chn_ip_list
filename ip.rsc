@@ -1,4 +1,4 @@
-# Generated at 2026-12-19 22:39:42 UTC
+# Generated at 2026-12-26 23:14:49 UTC
 # China public IP only (IPv4 + IPv6, no private/LAN/loopback)
 # Total IPv4: 5626, IPv6: 2120
 
@@ -7650,7 +7650,7 @@ add list=chnroute address=2407:fc80::/32
 add list=chnroute address=2407:fd80::/32
 add list=chnroute address=2408:4000::/22
 add list=chnroute address=2408:6000::/24
-add list=chnroute address=2408:8000::/20
+add list=chnroute address=2408:8000::/17
 add list=chnroute address=2409:1000::/20
 add list=chnroute address=2409:2000::/21
 add list=chnroute address=2409:6000::/20

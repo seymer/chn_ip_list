@@ -1,6 +1,6 @@
 # IP Lists Update Summary
 
-**Generated at:** 2026-12-19 22:39:43 UTC
+**Generated at:** 2026-12-26 23:14:49 UTC
 
 ## Statistics
 
@@ -27,4 +27,4 @@
 - `ipv6.yaml` (2122 lines, 44.1 KB)
 - `ip.mmdb` (398 lines, 212.2 KB)
 - `ipv4.mmdb` (328 lines, 107.3 KB)
-- `ipv6.mmdb` (327 lines, 106.1 KB)
+- `ipv6.mmdb` (327 lines, 106.0 KB)
